@@ -3,3 +3,11 @@
 README.md
 wrangler.jsonc
 worker
+.gitignore
+.DS_Store
+cgp-pipeline
+cgp-compliance
+marie setup
+cnc
+machine-data
+SBA_OII_Call_Prep.pdf

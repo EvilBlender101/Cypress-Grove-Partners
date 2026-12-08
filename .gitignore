@@ -10,3 +10,6 @@ marie setup/
 **/.DS_Store
 cnc/
 machine-data/
+
+# Private documents that were saved into this folder by mistake.
+SBA_OII_Call_Prep.pdf
