@@ -8,6 +8,19 @@
   var submitLabel = submit.innerHTML;
   var EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+  // Answers carried over from the fit check (/fit-check) fill in matching fields.
+  var given = new URLSearchParams(window.location.search);
+  ['county', 'amount', 'use'].forEach(function (name) {
+    var select = form.querySelector('select[name="' + name + '"]');
+    var value = given.get(name);
+    if (!select || !value) return;
+    for (var i = 0; i < select.options.length; i++) {
+      if (select.options[i].value === value) { select.value = value; break; }
+    }
+  });
+  var notes = form.querySelector('textarea[name="notes"]');
+  if (notes && given.get('notes') && !notes.value) notes.value = given.get('notes').slice(0, 300);
+
   var checks = [
     { id: 'f-name', ok: function (v) { return v.length > 0; } },
     { id: 'f-email', ok: function (v) { return EMAIL.test(v); } },
