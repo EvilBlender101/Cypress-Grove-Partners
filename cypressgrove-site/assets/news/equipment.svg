@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img"><rect width="160" height="120" rx="10" fill="#F1EBDC"/><g fill="none" stroke="#1E5B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><title>Equipment</title>
+<rect x="36" y="28" width="88" height="68" rx="6"/><path d="M36 44h88"/><rect x="48" y="52" width="48" height="34" rx="3"/>
+<path d="M72 52v12"/><path d="M68 64h8l-2 6h-4z" fill="#A98A3C" stroke="#A98A3C"/><path d="M58 82h28"/>
+<circle cx="110" cy="58" r="5"/><path d="M106 70h8m-8 8h8"/><path d="M46 36h10m6 0h4"/><path d="M30 100h100" stroke="#A98A3C"/></g></svg>

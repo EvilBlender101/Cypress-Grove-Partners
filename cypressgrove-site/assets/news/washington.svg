@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img"><rect width="160" height="120" rx="10" fill="#F1EBDC"/><g fill="none" stroke="#1E5B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><title>Washington</title>
+<path d="M80 22v8"/><circle cx="80" cy="20" r="2.5" fill="#A98A3C" stroke="#A98A3C"/>
+<path d="M60 52c0-13 9-22 20-22s20 9 20 22"/><path d="M56 52h48"/><path d="M64 52v-6m8 6v-9m8 9v-10m8 10v-9m8 9v-6"/>
+<path d="M44 60h72"/><path d="M38 96h84"/><path d="M50 60v32m12-32v32m12-32v32m12-32v32m12-32v32m12-32v32"/><path d="M42 92h76"/>
+<path d="M30 100h100" stroke="#A98A3C"/></g></svg>
