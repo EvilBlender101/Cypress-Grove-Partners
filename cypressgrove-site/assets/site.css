@@ -372,3 +372,11 @@ main,.footer{position:relative;z-index:1;}
 .mia-cta{margin-top:var(--s700);padding-top:var(--s300);border-top:1px solid var(--gold);}
 .mia-cta h2{margin-top:0;}
 @media (max-width:520px){.mia-example{grid-template-columns:1fr;}.mia h2{font-size:30px;}}
+
+/* CNC financing comparison table */
+.cnc-table-wrap{overflow-x:auto;margin:var(--s200) 0;}
+.cnc-table{width:100%;border-collapse:collapse;font-size:15px;line-height:22px;min-width:560px;}
+.cnc-table th,.cnc-table td{text-align:left;padding:var(--s100);border-bottom:1px solid var(--hair);vertical-align:top;color:var(--body-ink);}
+.cnc-table thead th{color:var(--green);font-weight:600;border-bottom:1px solid var(--gold);}
+.cnc-table tbody th{font-weight:600;color:var(--ink);}
+.cnc-table td:nth-child(2){background:rgba(30,91,67,.05);}
