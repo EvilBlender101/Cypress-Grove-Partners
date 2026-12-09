@@ -350,3 +350,25 @@ main,.footer{position:relative;z-index:1;}
 .news-item{display:grid;grid-template-columns:96px 1fr;gap:var(--s200);align-items:start;}
 .news-thumb{width:96px;height:72px;display:block;}
 @media (max-width:520px){.news-item{grid-template-columns:72px 1fr;gap:var(--s100);}.news-thumb{width:72px;height:54px;}}
+
+/* Made in America explainer */
+.mia{max-width:760px;}
+.mia h2{font-size:36px;margin:var(--s700) 0 var(--s200);}
+.mia p{color:var(--body-ink);font-size:17px;line-height:28px;}
+.mia-points,.mia-uses{padding:0;list-style:none;margin:var(--s200) 0;}
+.mia-points li{padding:var(--s100) 0;border-bottom:1px solid var(--hair);color:var(--body-ink);}
+.mia-points strong{color:var(--green);}
+.mia-uses li{display:flex;gap:var(--s100);align-items:center;padding:var(--s75) 0;color:var(--body-ink);}
+.mia-uses .ph{color:var(--gold);font-size:22px;}
+.mia-example{display:grid;grid-template-columns:1fr 1fr;gap:var(--s300);margin:var(--s300) 0;padding:var(--s300) 0;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);}
+.mia-example p{margin:0;font-size:15px;line-height:22px;}
+.mia-num{font-family:var(--display);font-size:44px!important;line-height:1!important;color:var(--green)!important;font-weight:600;margin-bottom:var(--s75)!important;}
+.mia-steps{padding-left:var(--s300);color:var(--body-ink);}
+.mia-steps li{margin-bottom:var(--s100);line-height:26px;}
+.mia-steps strong{color:var(--ink);}
+.mia-faq{border-bottom:1px solid var(--hair);padding:var(--s200) 0;}
+.mia-faq summary{cursor:pointer;font-weight:600;color:var(--ink);font-size:17px;}
+.mia-faq p{margin:var(--s100) 0 0;}
+.mia-cta{margin-top:var(--s700);padding-top:var(--s300);border-top:1px solid var(--gold);}
+.mia-cta h2{margin-top:0;}
+@media (max-width:520px){.mia-example{grid-template-columns:1fr;}.mia h2{font-size:30px;}}
